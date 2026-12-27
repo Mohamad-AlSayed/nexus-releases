@@ -2,7 +2,7 @@
 
 _Last updated: 27 December 2026_
 
-NEXUS VPN connects your device to VPN servers through a subscription link you add. It has no
+NEXUS VPN is published by ALSAYED ("we"). It connects your device to VPN servers through a subscription link you add. It has no
 advertising. It uses Android's VpnService only to run the VPN.
 
 ## What happens to your internet traffic
@@ -56,7 +56,7 @@ not post your subscription link there.
 
 # سياسة الخصوصية — NEXUS VPN لأندرويد
 
-يصل NEXUS VPN جهازك بسيرفرات VPN عبر رابط اشتراك تضيفه أنت. لا توجد فيه إعلانات، ويستخدم خدمة
+تنشر شركة ALSAYED هذا التطبيق. يصل NEXUS VPN جهازك بسيرفرات VPN عبر رابط اشتراك تضيفه أنت. لا توجد فيه إعلانات، ويستخدم خدمة
 VpnService في أندرويد لتشغيل الـ VPN فقط.
 
 - **إنترنت جهازك:** أثناء الاتصال يمر عبر نفق مشفّر إلى السيرفر الذي اخترته. لا نسجّل المواقع التي
